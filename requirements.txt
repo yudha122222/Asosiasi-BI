@@ -1,0 +1,10 @@
+pandas
+numpy
+mlxtend
+fpgrowth_py
+dash
+plotly
+networkx
+matplotlib
+scikit-learn
+joblib
